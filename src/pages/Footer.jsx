@@ -1,5 +1,5 @@
-import img from '../assets/box.webp'
-import logo from '../assets/logo.png'
+import img from '../assets/box.webp';
+import logo from '../assets/Logo.png'
 import {Phone ,MailOpen ,MapPin  } from 'lucide-react'
 import {FaFacebookF ,FaInstagram, FaYoutube} from 'react-icons/fa'
 
