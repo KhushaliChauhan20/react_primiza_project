@@ -28,11 +28,10 @@ const Navbar = () => {
   ];
 
   const categories = [
-    "Home Storage",
-    "Bathroom Storage",
-    "Kids Play",
-    "Soap Making",
-    "Drinkware & Daily essentials"
+    { name: "Home Storage", path: "/home-storage" },
+    { name: "Bathroom Storage", path: "/bathroom-storage" },
+    { name: "Kids Play", path: "/kids-play" },
+    { name: "Soap Making", path: "/soap-making" },
   ];
 
   return (
@@ -81,9 +80,8 @@ const Navbar = () => {
               COLLECTION
               <ChevronDown
                 size={16}
-                className={`transition-transform duration-300 ${
-                  collectionOpen ? "rotate-180" : ""
-                }`}
+                className={`transition-transform duration-300 ${collectionOpen ? "rotate-180" : ""
+                  }`}
               />
             </Link>
 
@@ -99,10 +97,10 @@ const Navbar = () => {
                     {categories.map((category, index) => (
                       <Link
                         key={index}
-                        to="/collection"
+                        to={category.path}
                         className="text-base font-medium hover:text-red-500 transition"
                       >
-                        {category}
+                        {category.name}
                       </Link>
                     ))}
 
@@ -178,9 +176,8 @@ const Navbar = () => {
               COLLECTION
               <ChevronDown
                 size={17}
-                className={`transition-transform ${
-                  collectionOpen ? "rotate-180" : ""
-                }`}
+                className={`transition-transform ${collectionOpen ? "rotate-180" : ""
+                  }`}
               />
             </button>
 
