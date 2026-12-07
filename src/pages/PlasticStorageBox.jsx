@@ -134,10 +134,10 @@ const PlasticStorageBox = () => {
             <button
               key={image}
               onClick={() => setActiveImage(image)}
-              className={`shrink-0 w-[65px] h-[65px] sm:w-[85px] sm:h-[85px] border rounded-md overflow-hidden transition ${
+              className={`shrink-0 w-[65px] h-[65px] sm:w-[85px] sm:h-[85px] opacity-[0.4] border rounded-md overflow-hidden transition ${
                 activeImage === image
-                  ? "border-black border-2"
-                  : "border-gray-200 hover:border-gray-500"
+                  ? "border-black border-2 opacity-[1]"
+                  : "border-gray-200 hover:border-gray-500 "
               }`}
             >
               <img
