@@ -18,6 +18,7 @@ import banner from '../assets/Primiza-full-img.webp'
 import review from '../assets/review.webp'
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import review1 from '../assets/reviw_img.png'
+import BlobButton from "./BlobButton";
 
 // Import images
 import img1 from "../assets/Blog/tent-house.webp";
@@ -60,18 +61,6 @@ const Home = () => {
         }
       );
 
-      // const counter = { value: 0 };
-
-      // gsap.to(counter, {
-      //   value: 1000,
-      //   duration: 3,
-      //   ease: "power1.out",
-
-      //   onUpdate: () => {
-      //     countRef.current.textContent =
-      //       Math.ceil(counter.value).toLocaleString() + "+";
-      //   },
-      // });
       const animateCounter = (ref, target, suffix, duration, onScroll = false) => {
         const counter = { value: 0 };
 
@@ -86,7 +75,6 @@ const Home = () => {
                 Math.ceil(counter.value).toLocaleString() + suffix;
             }
           },
-
 
           scrollTrigger: {
             trigger: ref.current,
@@ -124,7 +112,7 @@ const Home = () => {
 
       // Multiple section animations
       ScrollTrigger.batch(".sectionRef", {
-        start: "top 90%",
+        start: "top 80%",
         onEnter: (elements) => {
           gsap.fromTo(
             elements,
@@ -226,11 +214,11 @@ const Home = () => {
   return (
 
     <>
-      <section className="px-4 sm:px-7 mx-auto lg:mt-7">
+      <section className="px-4 sm:px-7 mx-auto lg:mt-7 ">
 
         {/* Main Heading */}
         <div
-          className="w-full md:text-left text-center md:text-[40px] text-[41px] lg:text-[60px] font-bold md:leading-[1.9] lg:leading-[1.5 pt-8 md:pt-12 flex flex-wrap">
+          className="w-full md:text-left text-center md:text-[40px] text-[41px] lg:text-[60px] font-bold md:leading-[1.9] lg:leading-[1.5 pt-8 md:pt-12 flex flex-wrap justify-center">
 
           <div className="heroText"> P<span className="text-red-500">R</span>IMIZA Where </div>
 
@@ -275,9 +263,9 @@ const Home = () => {
 
 
         {/* Description and Clients */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 pt-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 pt-6  items-center px-10">
 
-          <div className="break-normal text-base sm:text-[17px] text-justify text-gray-800">
+          <div className="break-normal text-base sm:text-[17px] text-justify text-gray-800 ">
             Premium home & kitchen storage solutions designed for modern living.
             From durable organizers to smart space-saving essentials, PRIMIZA
             brings quality, innovation, and long-lasting trust to your everyday life.
@@ -299,20 +287,64 @@ const Home = () => {
 
         {/* Buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
+          {/*Shop Button  */}
+          <div>
+          <button className="group relative z-0 overflow-hidden rounded-full border-2 border-black bg-black px-12 py-3 text-base font-bold uppercase text-white transition-colors duration-500 hover:text-black">
+            {/* Button Text */}
+            <span className="relative z-20">
+              Shop Collection
+            </span>
 
-          <button className="relative inline-flex items-center justify-center overflow-hidden hover:text-black hover:border-2 bg-black text-white group border rounded-full w-full sm:w-65 py-3 bg-black text-white font-bold ">
-            <span className="absolute w-0 h-0 transition-all duration-500 ease-out bg-white rounded-full group-hover:w-65 group-hover:h-70 "></span>
-            <span className="relative">SHOP COLLECTIONS</span>
+            {/* Blob 1 */}
+            <span className="absolute -bottom-full left-0 z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
+            {/* Blob 2 */}
+            <span className="absolute -bottom-full left-[25%] z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 delay-75 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
+            {/* Blob 3 */}
+            <span className="absolute -bottom-full left-1/2 z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 delay-150 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
+            {/* Blob 4 */}
+            <span className="absolute -bottom-full left-[75%] z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 delay-200 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
           </button>
+        </div>
+
 
           {/* <button className="border rounded-full w-full sm:w-65 py-3 bg-black text-white font-bold">
             SHOP COLLECTIONS
           </button> */}
 
-          <button className="relative inline-flex items-center justify-center overflow-hidden hover:text-white bg-white font-black group border rounded-full w-full sm:w-50 py-3 border-2 font-semibold">
-            <span className="absolute w-0 h-0 transition-all duration-500 ease-out bg-black rounded-full group-hover:w-56 group-hover:h-70 "></span>
-            <span className="relative">LEARN MORE</span>
+         {/*Learn More Button  */}
+          <div>
+          <button className="group relative z-0 overflow-hidden rounded-full border-2 border-black bg-white px-12 py-3 text-base font-bold uppercase text-black transition-colors duration-500 hover:text-white">
+            {/* Button Text */}
+            <span className="relative z-20">
+              Learn More
+            </span>
+
+            {/* Blob 1 */}
+            <span className="absolute -bottom-full left-0 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
+            {/* Blob 2 */}
+            <span className="absolute -bottom-full left-[25%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-75 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
+            {/* Blob 3 */}
+            <span className="absolute -bottom-full left-1/2 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-150 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
+            {/* Blob 4 */}
+            <span className="absolute -bottom-full left-[75%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-200 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
           </button>
+        </div>
 
           {/* <button className="border rounded-full w-full sm:w-50 py-3 border-2 font-semibold">
             LEARN MORE
@@ -649,8 +681,8 @@ const Home = () => {
       </section >
 
       <section className="mt-10 m-4 mx-auto">
-        <div className='md:grid md:grid-cols-2 lg:ms-8 lg:gap-10 md:m-3 md:gap-5'>
-          <div>
+        <div className='md:grid md:grid-cols-2 lg:mx-8 lg:gap-10 md:m-3 md:gap-5'>
+          <div className="float-end">
             <img src={review} alt="" className='rounded-3xl md:h-full w-full object-cover' />
           </div>
           <div className='flex flex-col justify-center'>

@@ -37,22 +37,137 @@ const Navbar = () => {
   return (
     <header className="relative z-50 bg-white">
 
-      {/* Mobile and Tablet Header */}
-      <div className="lg:hidden flex w-full items-center justify-between py-4 px-8 shadow-md">
 
-        <button onClick={() => setMenuOpen(!menuOpen)}>
-          {menuOpen ? <X size={27} /> : <Menu size={27} />}
-        </button>
+      {/* MOBILE AND TABLET NAVBAR */}
+      <div className="lg:hidden w-full relative">
 
-        <img
-          src={logo}
-          alt="PRIMIZA"
-          className="absolute left-1/2 -translate-x-1/2 w-[100px] sm:w-[200px] object-contain"
-        />
+        {/* TOP HEADER */}
+        <div className="relative flex items-center justify-between px-5 sm:px-8 py-4 shadow-md bg-white">
 
-        <button className="h-9 w-9 rounded-full bg-red-600 flex items-center justify-center text-white">
-          <BookOpen size={20} />
-        </button>
+          {/* Hamburger Button */}
+          <button
+            onClick={() => setMenuOpen(!menuOpen)}
+            className="text-gray-800"
+          >
+            {menuOpen ? <X size={27} /> : <Menu size={27} />}
+          </button>
+
+          {/* Logo */}
+          <Link to="/" onClick={() => setMenuOpen(false)}>
+            <img
+              src={logo}
+              alt="PRIMIZA"
+              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[110px] sm:w-[140px] object-contain"
+            />
+          </Link>
+
+          {/* Catalogue Icon */}
+          <button className="h-9 w-9 rounded-full bg-red-600 flex items-center justify-center text-white">
+            <BookOpen size={20} />
+          </button>
+
+        </div>
+
+
+        {/* MOBILE AND TABLET MENU */}
+        {menuOpen && (
+          <nav className="absolute top-full left-0 w-full bg-white shadow-lg z-50 flex flex-col gap-5 p-6 font-semibold text-sm">
+
+            {/* HOME */}
+            <Link
+              to="/"
+              onClick={() => setMenuOpen(false)}
+              className="hover:text-red-600"
+            >
+              HOME
+            </Link>
+
+            {/* ABOUT US */}
+            <Link
+              to="/about-us"
+              onClick={() => setMenuOpen(false)}
+              className="hover:text-red-600"
+            >
+              ABOUT US
+            </Link>
+
+
+            {/* COLLECTION */}
+            <div className="w-full">
+
+              <button
+                type="button"
+                onClick={() => setCollectionOpen((prev) => !prev)}
+                className="flex items-center justify-between w-full py-2"
+              >
+                <span>COLLECTION</span>
+
+                <ChevronDown
+                  size={18}
+                  className={`transition-transform duration-300 ${collectionOpen ? "rotate-180" : ""
+                    }`}
+                />
+              </button>
+
+              {/* SUBMENU */}
+              <div
+                className={`grid transition-all duration-300 ease-in-out ${collectionOpen
+                  ? "grid-rows-[1fr] opacity-100"
+                  : "grid-rows-[0fr] opacity-0"
+                  }`}
+              >
+                <div className="overflow-hidden">
+
+                  <div className="flex flex-col gap-4 pl-5 py-3 text-gray-600 font-normal">
+
+                    {categories.map((category) => (
+                      <Link
+                        key={category.path}
+                        to={category.path}
+                        onClick={() => {
+                          setMenuOpen(false);
+                          setCollectionOpen(false);
+                        }}
+                        className="hover:text-red-600"
+                      >
+                        {category.name}
+                      </Link>
+                    ))}
+
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+            {/* BLOG */}
+            <Link
+              to="/blog"
+              onClick={() => setMenuOpen(false)}
+              className="hover:text-red-600"
+            >
+              BLOG
+            </Link>
+
+
+            {/* CONTACT US */}
+            <Link
+              to="/contact-us"
+              onClick={() => setMenuOpen(false)}
+              className="hover:text-red-600"
+            >
+              CONTACT US
+            </Link>
+
+
+            {/* CATALOGUE */}
+            <button className="bg-red-600 text-white px-5 py-3 rounded-md w-full hover:bg-red-700">
+              DOWNLOAD CATALOGUE
+            </button>
+
+          </nav>
+        )}
 
       </div>
 
@@ -149,65 +264,81 @@ const Navbar = () => {
         </nav>
 
         {/* Catalogue */}
-        <button className="relative inline-flex items-center justify-center overflow-hidden hover:text-white bg-white group border-2 rounded-full px-12 py-2 font-semibold text-lg">
+        <div>
+          <button className="group relative z-0 overflow-hidden rounded-full border-2 border-black bg-white px-12 py-3 text-base font-bold uppercase text-black transition-colors duration-500 hover:text-white">
+            {/* Button Text */}
+            <span className="relative z-20">
+              CATALOGUE
+            </span>
 
-          <span className="absolute w-0 h-0 transition-all duration-500 ease-out bg-black rounded-full group-hover:w-56 group-hover:h-70"></span>
+            {/* Blob 1 */}
+            <span className="absolute -bottom-full left-0 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
 
-          <span className="relative">CATALOGUE</span>
+            {/* Blob 2 */}
+            <span className="absolute -bottom-full left-[25%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-75 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
 
-        </button>
+            {/* Blob 3 */}
+            <span className="absolute -bottom-full left-1/2 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-150 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
 
-      </div>
+            {/* Blob 4 */}
+            <span className="absolute -bottom-full left-[75%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-200 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
 
-      {/* Mobile and Tablet Dropdown */}
-      {menuOpen && (
-        <nav className="absolute top-full left-0 w-full bg-white shadow-lg z-50 flex flex-col gap-5 p-5 lg:hidden font-semibold text-sm">
+          </button>
+        </div>
+</div>
+        {/* Mobile and Tablet Dropdown */}
+        {menuOpen && (
+          <nav className="absolute top-full left-0 w-full bg-white shadow-lg z-50 flex flex-col gap-5 p-5 lg:hidden font-semibold text-sm">
 
-          <Link to="/" onClick={() => setMenuOpen(false)}>HOME</Link>
+            <Link to="/" onClick={() => setMenuOpen(false)}>HOME</Link>
 
-          <Link to="/about-us" onClick={() => setMenuOpen(false)}>ABOUT US</Link>
+            <Link to="/about-us" onClick={() => setMenuOpen(false)}>ABOUT US</Link>
 
-          <div>
+            <div>
 
-            <button
-              onClick={() => setCollectionOpen(!collectionOpen)}
-              className="flex items-center justify-between w-full"
-            >
-              COLLECTION
-              <ChevronDown
-                size={17}
-                className={`transition-transform ${collectionOpen ? "rotate-180" : ""
-                  }`}
-              />
-            </button>
+              <button
+                onClick={() => setCollectionOpen(!collectionOpen)}
+                className="flex items-center justify-between w-full"
+              >
+                COLLECTION
+                <ChevronDown
+                  size={17}
+                  className={`transition-transform ${collectionOpen ? "rotate-180" : ""
+                    }`}
+                />
+              </button>
 
-            {collectionOpen && (
-              <div className="flex flex-col gap-4 pl-4 pt-4 text-gray-600">
+              {collectionOpen && (
+                <div className="flex flex-col gap-4 pl-4 pt-4 text-gray-600">
 
-                {categories.map((category, index) => (
-                  <Link
-                    key={index}
-                    to="/collection"
-                    onClick={() => {
-                      setMenuOpen(false);
-                      setCollectionOpen(false);
-                    }}
-                  >
-                    {category}
-                  </Link>
-                ))}
+                  {categories.map((category, index) => (
+                    <Link
+                      key={index}
+                      to="/collection"
+                      onClick={() => {
+                        setMenuOpen(false);
+                        setCollectionOpen(false);
+                      }}
+                    >
+                      {category}
+                    </Link>
+                  ))}
 
-              </div>
-            )}
+                </div>
+              )}
 
-          </div>
+            </div>
 
-          <Link to="/blog" onClick={() => setMenuOpen(false)}>BLOG</Link>
+            <Link to="/blog" onClick={() => setMenuOpen(false)}>BLOG</Link>
 
-          <Link to="/contact-us" onClick={() => setMenuOpen(false)}>CONTACT US</Link>
+            <Link to="/contact-us" onClick={() => setMenuOpen(false)}>CONTACT US</Link>
 
-        </nav>
-      )}
+          </nav>
+        )}
 
     </header>
   );

@@ -34,10 +34,31 @@ const Footer = () => {
         </div>
 
         <div className="mt-5">
-          <button className="relative inline-flex items-center justify-center overflow-hidden hover:border-black hover:text-white bg-white font-black group border rounded-full px-8 py-2 border-2 font-semibold text-base sm:text-lg bg-white text-black">
-            <span className="absolute w-0 h-0 transition-all duration-500 ease-out bg-black rounded-full group-hover:w-56 group-hover:h-70 "></span>
-            <span className="relative">GET OFFER</span>
+          <div>
+          <button className="group relative z-0 overflow-hidden rounded-full border-2 border-black bg-white px-12 py-3 text-base font-bold uppercase text-black transition-colors duration-500 hover:text-white">
+            {/* Button Text */}
+            <span className="relative z-20">
+              GET OFFER
+            </span>
+
+            {/* Blob 1 */}
+            <span className="absolute -bottom-full left-0 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
+            {/* Blob 2 */}
+            <span className="absolute -bottom-full left-[25%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-75 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
+            {/* Blob 3 */}
+            <span className="absolute -bottom-full left-1/2 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-150 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
+            {/* Blob 4 */}
+            <span className="absolute -bottom-full left-[75%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-200 ease-out group-hover:bottom-0 group-hover:scale-150">
+            </span>
+
           </button>
+        </div>
           {/* <button className="border rounded-full px-8 py-2 border-2 font-semibold text-base sm:text-lg bg-white text-black">
             GET OFFER
           </button> */}
