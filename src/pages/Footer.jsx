@@ -106,7 +106,7 @@ const Footer = () => {
       <div className="flex items-start">
         <div className="h-10 w-10 shrink-0 bg-red-600 flex justify-center items-center text-white">
           <Phone />
-        </div>
+        </div>  
         <div className="ms-3 min-w-0">
           <div className="font-semibold">Phone</div>
           <div>+919824752511</div>

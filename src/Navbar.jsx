@@ -172,7 +172,7 @@ const Navbar = () => {
       </div>
 
       {/* Desktop Header */}
-      <div className="hidden px-7 py-5 lg:flex w-full items-center justify-between">
+      <div className="hidden px-6 py-5 lg:flex w-full items-center justify-between">
 
         <img src={logo} alt="PRIMIZA" className="w-[140px]" />
 

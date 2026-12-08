@@ -262,7 +262,7 @@ const Home = () => {
 
         {/* Description and Clients */}
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 pt-6  items-center px-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 pt-6 items-center justify-center px-10">
 
           <div className="break-normal text-base sm:text-[17px] text-justify text-gray-800 ">
             Premium home & kitchen storage solutions designed for modern living.
