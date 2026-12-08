@@ -18,8 +18,6 @@ import banner from '../assets/Primiza-full-img.webp'
 import review from '../assets/review.webp'
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import review1 from '../assets/reviw_img.png'
-import BlobButton from "./BlobButton";
-
 // Import images
 import img1 from "../assets/Blog/tent-house.webp";
 import img2 from "../assets/Blog/2.webp";
@@ -215,7 +213,7 @@ const Home = () => {
 
     <>
       <section className="px-4 sm:px-7 mx-auto lg:mt-7 ">
-
+        <div className="flex justify-center">
         {/* Main Heading */}
         <div
           className="w-full md:text-left text-center md:text-[40px] text-[41px] lg:text-[60px] font-bold md:leading-[1.9] lg:leading-[1.5 pt-8 md:pt-12 flex flex-wrap justify-center">
@@ -260,9 +258,10 @@ const Home = () => {
           <div className="heroText"> Living Starts With Design </div>
 
         </div>
-
+</div>
 
         {/* Description and Clients */}
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 pt-6  items-center px-10">
 
           <div className="break-normal text-base sm:text-[17px] text-justify text-gray-800 ">
