@@ -251,7 +251,6 @@ const Navbar = () => {
                     ))}
 
                   </div>
-
                 </div>
               </div>
             )}
@@ -289,56 +288,56 @@ const Navbar = () => {
 
           </button>
         </div>
-</div>
-        {/* Mobile and Tablet Dropdown */}
-        {menuOpen && (
-          <nav className="absolute top-full left-0 w-full bg-white shadow-lg z-50 flex flex-col gap-5 p-5 lg:hidden font-semibold text-sm">
+      </div>
+      {/* Mobile and Tablet Dropdown */}
+      {menuOpen && (
+        <nav className="absolute top-full left-0 w-full bg-white shadow-lg z-50 flex flex-col gap-5 p-5 lg:hidden font-semibold text-sm">
 
-            <Link to="/" onClick={() => setMenuOpen(false)}>HOME</Link>
+          <Link to="/" onClick={() => setMenuOpen(false)}>HOME</Link>
 
-            <Link to="/about-us" onClick={() => setMenuOpen(false)}>ABOUT US</Link>
+          <Link to="/about-us" onClick={() => setMenuOpen(false)}>ABOUT US</Link>
 
-            <div>
+          <div>
 
-              <button
-                onClick={() => setCollectionOpen(!collectionOpen)}
-                className="flex items-center justify-between w-full"
-              >
-                COLLECTION
-                <ChevronDown
-                  size={17}
-                  className={`transition-transform ${collectionOpen ? "rotate-180" : ""
-                    }`}
-                />
-              </button>
+            <button
+              onClick={() => setCollectionOpen(!collectionOpen)}
+              className="flex items-center justify-between w-full"
+            >
+              COLLECTION
+              <ChevronDown
+                size={17}
+                className={`transition-transform ${collectionOpen ? "rotate-180" : ""
+                  }`}
+              />
+            </button>
 
-              {collectionOpen && (
-                <div className="flex flex-col gap-4 pl-4 pt-4 text-gray-600">
+            {collectionOpen && (
+              <div className="flex flex-col gap-4 pl-4 pt-4 text-gray-600">
 
-                  {categories.map((category, index) => (
-                    <Link
-                      key={index}
-                      to="/collection"
-                      onClick={() => {
-                        setMenuOpen(false);
-                        setCollectionOpen(false);
-                      }}
-                    >
-                      {category}
-                    </Link>
-                  ))}
+                {categories.map((category, index) => (
+                  <Link
+                    key={index}
+                    to="/collection"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setCollectionOpen(false);
+                    }}
+                  >
+                    {category}
+                  </Link>
+                ))}
 
-                </div>
-              )}
+              </div>
+            )}
 
-            </div>
+          </div>
 
-            <Link to="/blog" onClick={() => setMenuOpen(false)}>BLOG</Link>
+          <Link to="/blog" onClick={() => setMenuOpen(false)}>BLOG</Link>
 
-            <Link to="/contact-us" onClick={() => setMenuOpen(false)}>CONTACT US</Link>
+          <Link to="/contact-us" onClick={() => setMenuOpen(false)}>CONTACT US</Link>
 
-          </nav>
-        )}
+        </nav>
+      )}
 
     </header>
   );

@@ -214,51 +214,51 @@ const Home = () => {
     <>
       <section className="px-4 sm:px-7 mx-auto lg:mt-7 ">
         <div className="flex justify-center">
-        {/* Main Heading */}
-        <div
-          className="w-full md:text-left text-center md:text-[40px] text-[41px] lg:text-[60px] font-bold md:leading-[1.9] lg:leading-[1.5 pt-8 md:pt-12 flex flex-wrap justify-center">
+          {/* Main Heading */}
+          <div
+            className="w-full md:text-left text-center md:text-[40px] text-[41px] lg:text-[60px] font-bold md:leading-[1.9] lg:leading-[1.5 pt-8 md:pt-12 flex flex-wrap justify-center">
 
-          <div className="heroText"> P<span className="text-red-500">R</span>IMIZA Where </div>
+            <div className="heroText"> P<span className="text-red-500">R</span>IMIZA Where </div>
 
-          {/* Storage Image */}
-          <span className="relative inline-block align-middle rounded-full overflow-hidden mx-1 sm:mx-2 my-4 md:my-0 lg:my-1">
-            <img
-              src={storage}
-              alt=""
-              className=" md:w-[380px] md:h-[70px] w-[400px] h-[70px] lg:w-[420px] lg:h-[100px] object-cover"
-            />
+            {/* Storage Image */}
+            <span className="relative inline-block align-middle rounded-full overflow-hidden mx-1 sm:mx-2 my-4 md:my-0 lg:my-1">
+              <img
+                src={storage}
+                alt=""
+                className=" md:w-[380px] md:h-[70px] w-[400px] h-[70px] lg:w-[420px] lg:h-[100px] object-cover"
+              />
 
-            <span className="absolute inset-0 bg-[#ab4e35]/40"></span>
+              <span className="absolute inset-0 bg-[#ab4e35]/40"></span>
 
-            <span
-              ref={storageTextRef}
-              className="absolute inset-0 flex items-center justify-center text-white md:text-4xl text-4xl lg:text-5xl font-bold origin-center">
-              Storage
+              <span
+                ref={storageTextRef}
+                className="absolute inset-0 flex items-center justify-center text-white md:text-4xl text-4xl lg:text-5xl font-bold origin-center">
+                Storage
+              </span>
             </span>
-          </span>
 
-          <div className="heroText">Meets Style</div>
+            <div className="heroText">Meets Style</div>
 
-          {/* Better Image */}
-          <span className="relative inline-block align-middle rounded-full overflow-hidden sm:mx-2 my-4 md:mt-2 md:mb-0 lg:my-3">
-            <img
-              src={better}
-              alt=""
-              className="md:w-[460px] md:h-[70px] w-[400px] h-[70px] lg:w-[480px] lg:h-[100px] object-cover"
-            />
+            {/* Better Image */}
+            <span className="relative inline-block align-middle rounded-full overflow-hidden sm:mx-2 my-4 md:mt-2 md:mb-0 lg:my-3">
+              <img
+                src={better}
+                alt=""
+                className="md:w-[460px] md:h-[70px] w-[400px] h-[70px] lg:w-[480px] lg:h-[100px] object-cover"
+              />
 
-            <span className="absolute inset-0 bg-[#ab4e35]/40"></span>
+              <span className="absolute inset-0 bg-[#ab4e35]/40"></span>
 
-            <span
-              className="heroText absolute inset-0 flex items-center justify-center text-white md:text-4xl text-4xl lg:text-5xl font-bold">
-              Better
+              <span
+                className="heroText absolute inset-0 flex items-center justify-center text-white md:text-4xl text-4xl lg:text-5xl font-bold">
+                Better
+              </span>
             </span>
-          </span>
 
-          <div className="heroText"> Living Starts With Design </div>
+            <div className="heroText"> Living Starts With Design </div>
 
+          </div>
         </div>
-</div>
 
         {/* Description and Clients */}
 
@@ -288,62 +288,62 @@ const Home = () => {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
           {/*Shop Button  */}
           <div>
-          <button className="group relative z-0 overflow-hidden rounded-full border-2 border-black bg-black px-12 py-3 text-base font-bold uppercase text-white transition-colors duration-500 hover:text-black">
-            {/* Button Text */}
-            <span className="relative z-20">
-              Shop Collection
-            </span>
+            <button className="group relative z-0 overflow-hidden rounded-full border-2 border-black bg-black px-12 py-3 text-base font-bold uppercase text-white transition-colors duration-500 hover:text-black">
+              {/* Button Text */}
+              <span className="relative z-20">
+                Shop Collection
+              </span>
 
-            {/* Blob 1 */}
-            <span className="absolute -bottom-full left-0 z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 ease-out group-hover:bottom-0 group-hover:scale-150">
-            </span>
+              {/* Blob 1 */}
+              <span className="absolute -bottom-full left-0 z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 ease-out group-hover:bottom-0 group-hover:scale-150">
+              </span>
 
-            {/* Blob 2 */}
-            <span className="absolute -bottom-full left-[25%] z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 delay-75 ease-out group-hover:bottom-0 group-hover:scale-150">
-            </span>
+              {/* Blob 2 */}
+              <span className="absolute -bottom-full left-[25%] z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 delay-75 ease-out group-hover:bottom-0 group-hover:scale-150">
+              </span>
 
-            {/* Blob 3 */}
-            <span className="absolute -bottom-full left-1/2 z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 delay-150 ease-out group-hover:bottom-0 group-hover:scale-150">
-            </span>
+              {/* Blob 3 */}
+              <span className="absolute -bottom-full left-1/2 z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 delay-150 ease-out group-hover:bottom-0 group-hover:scale-150">
+              </span>
 
-            {/* Blob 4 */}
-            <span className="absolute -bottom-full left-[75%] z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 delay-200 ease-out group-hover:bottom-0 group-hover:scale-150">
-            </span>
+              {/* Blob 4 */}
+              <span className="absolute -bottom-full left-[75%] z-10 h-12 w-1/3 rounded-full bg-white transition-all duration-300 delay-200 ease-out group-hover:bottom-0 group-hover:scale-150">
+              </span>
 
-          </button>
-        </div>
+            </button>
+          </div>
 
 
           {/* <button className="border rounded-full w-full sm:w-65 py-3 bg-black text-white font-bold">
             SHOP COLLECTIONS
           </button> */}
 
-         {/*Learn More Button  */}
+          {/*Learn More Button  */}
           <div>
-          <button className="group relative z-0 overflow-hidden rounded-full border-2 border-black bg-white px-12 py-3 text-base font-bold uppercase text-black transition-colors duration-500 hover:text-white">
-            {/* Button Text */}
-            <span className="relative z-20">
-              Learn More
-            </span>
+            <button className="group relative z-0 overflow-hidden rounded-full border-2 border-black bg-white px-12 py-3 text-base font-bold uppercase text-black transition-colors duration-500 hover:text-white">
+              {/* Button Text */}
+              <span className="relative z-20">
+                Learn More
+              </span>
 
-            {/* Blob 1 */}
-            <span className="absolute -bottom-full left-0 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 ease-out group-hover:bottom-0 group-hover:scale-150">
-            </span>
+              {/* Blob 1 */}
+              <span className="absolute -bottom-full left-0 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 ease-out group-hover:bottom-0 group-hover:scale-150">
+              </span>
 
-            {/* Blob 2 */}
-            <span className="absolute -bottom-full left-[25%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-75 ease-out group-hover:bottom-0 group-hover:scale-150">
-            </span>
+              {/* Blob 2 */}
+              <span className="absolute -bottom-full left-[25%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-75 ease-out group-hover:bottom-0 group-hover:scale-150">
+              </span>
 
-            {/* Blob 3 */}
-            <span className="absolute -bottom-full left-1/2 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-150 ease-out group-hover:bottom-0 group-hover:scale-150">
-            </span>
+              {/* Blob 3 */}
+              <span className="absolute -bottom-full left-1/2 z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-150 ease-out group-hover:bottom-0 group-hover:scale-150">
+              </span>
 
-            {/* Blob 4 */}
-            <span className="absolute -bottom-full left-[75%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-200 ease-out group-hover:bottom-0 group-hover:scale-150">
-            </span>
+              {/* Blob 4 */}
+              <span className="absolute -bottom-full left-[75%] z-10 h-12 w-1/3 rounded-full bg-black transition-all duration-300 delay-200 ease-out group-hover:bottom-0 group-hover:scale-150">
+              </span>
 
-          </button>
-        </div>
+            </button>
+          </div>
 
           {/* <button className="border rounded-full w-full sm:w-50 py-3 border-2 font-semibold">
             LEARN MORE
